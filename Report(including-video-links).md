@@ -8,8 +8,8 @@ My another solution that has been made successfully is using the existing PS4 jo
 
 Two solutions here: USB serials and Bluetooth serials.
 
-USB Serials:https://www.youtube.com/watch?v=2ndcL9zVVf0 (PS4)
+USB Serials video:https://www.youtube.com/watch?v=2ndcL9zVVf0 (PS4)
 
-Bluetooth Serials:https://www.youtube.com/watch?v=h3T0BhGyYE8 (PS4)
+Bluetooth Serials video:https://www.youtube.com/watch?v=h3T0BhGyYE8 (PS4)
 
 Reference: https://www.allaboutcircuits.com/projects/communicate-with-your-arduino-through-android/
