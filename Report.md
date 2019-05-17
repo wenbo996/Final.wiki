@@ -6,8 +6,8 @@ The most challenging part for me in this project, probably be how to covert the 
 
 Two solutions here: USB serials and Bluetooth serials.
 
-USB Serials:
+USB Serials:https://www.youtube.com/watch?v=2ndcL9zVVf0
 
-Bluetooth Serials:
+Bluetooth Serials:https://www.youtube.com/watch?v=h3T0BhGyYE8
 
 Reference: https://www.allaboutcircuits.com/projects/communicate-with-your-arduino-through-android/
