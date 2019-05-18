@@ -6,6 +6,7 @@ The most challenging part for me in this project, probably be how to covert the 
 ![](https://www.thingsconnected.io/wp-content/uploads/2017/03/arduino-joystick-module-fritzing.jpg)
 
 My another solution that has been made successfully is using the existing PS4 joystick controllers, setting up each specific function for functioning buttons in the Android system. Gaming like PUBG Moblie is also applicable in this way, but there's no point for that when being in a situation like GYM. 
+![](https://image.geek-workshop.com/forum/201210/24/171751940qn01b38880q08.jpg)
 
 Two solutions here: USB serials and Bluetooth serials.
 
