@@ -6,4 +6,3 @@ My solution: put the button-joystick into the machines like running machines aro
 
 Application: For the most part, for sure, is to skip to next song or go back, and I will make this happen by the use of X-axis joystick. Since we got XY-axises directions in the joystick, I would also like to put the volume down and up function for the Y-axis of the joystick. 
 
-https://cdn.shopify.com/s/files/1/1527/6765/products/e6b79492-708b-4232-8959-5e5874951e98_1024x1024.jpg?v=1544626235
